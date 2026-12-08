@@ -15,6 +15,83 @@
 const $ = (id) => document.getElementById(id);
 
 const foodSearch = $("foodSearch");
+
+// -----------------------------------------------------
+// ASSAMESE PHONETIC FOOD SEARCH
+// -----------------------------------------------------
+
+const assameseFoodWords = {
+  apel: "আপেল",
+  apple: "আপেল",
+  komola: "কমলা",
+  aam: "আম",
+  am: "আম",
+  kola: "কলা",
+  kela: "কলা",
+  alu: "আলু",
+  potato: "আলু",
+  bilahi: "বিলাহী",
+  tomato: "বিলাহী",
+  piyaj: "পিয়াঁজ",
+  pyaj: "পিয়াঁজ",
+  onion: "পিয়াঁজ",
+  nahoru: "নহৰু",
+  nahar: "নহৰু",
+  garlic: "নহৰু",
+  ada: "আদা",
+  ginger: "আদা",
+  bhat: "ভাত",
+  rice: "চাউল",
+  dal: "দাইল",
+  daal: "দাইল",
+  masur: "মচুৰ",
+  egg: "কণী",
+  dim: "কণী",
+  fish: "মাছ",
+  maas: "মাছ",
+  chicken: "মুৰ্গী",
+  kukura: "মুৰ্গী",
+  gakhir: "গাখীৰ",
+  gakhir: "গাখীৰ",
+  milk: "গাখীৰ",
+  doi: "দৈ",
+  curd: "দৈ",
+  pani: "পানী",
+  water: "পানী",
+  nimok: "নিমখ",
+  nimak: "নিমখ",
+  salt: "নিমখ",
+  chini: "চেনি",
+  sugar: "চেনি",
+  tel: "তেল",
+  oil: "তেল",
+  ruti: "ৰুটি",
+  roti: "ৰুটি",
+  bread: "পাউৰুটি",
+  komora: "ৰঙালাউ",
+  lau: "লাউ",
+  jhinga: "জিকা",
+  bhendi: "ভেণ্ডি",
+  carrot: "গাজৰ",
+  gajor: "গাজৰ",
+  cucumber: "তিয়ঁহ",
+  tiyoh: "তিয়ঁহ",
+  lemon: "নেমু",
+  nemu: "নেমু",
+  kola: "কলা",
+  banana: "কল",
+  mango: "আম",
+  orange: "কমলা"
+};
+
+function convertAssameseFoodSearch() {
+  if (currentLanguage !== "as") return;
+
+  foodSearch.value = foodSearch.value.replace(/\S+/g, word => {
+    return assameseFoodWords[word.toLowerCase()] || word;
+  });
+}
+
 // Pramukh IME - Assamese phonetic typing
 // Assamese phonetic typing support
 let assameseIME = null;
