@@ -1,9 +1,9 @@
 [
   {
     "id": "apple-raw",
+    "name": "Apple",
     "name_as": "আপেল",
     "name_hi": "सेब",
-    "name": "Apple",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -41,9 +41,9 @@
   {
     "id": "orange-raw",
     "name": "Orange",
-"name_as": "কমলা",
-"name_hi": "संतरा",
-"category": "Fruits",
+    "name_as": "কমলা",
+    "name_hi": "संतरा",
+    "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
       "কমলা",
@@ -79,6 +79,8 @@
   {
     "id": "tomato-raw",
     "name": "Tomato",
+    "name_as": "বিলাহী",
+    "name_hi": "टमाटर",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -117,6 +119,8 @@
   {
     "id": "banana-raw",
     "name": "Banana",
+    "name_as": "কল",
+    "name_hi": "केला",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -154,6 +158,8 @@
   {
     "id": "guava-raw",
     "name": "Guava",
+    "name_as": "মধুৰি আম",
+    "name_hi": "अमरूद",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -191,6 +197,8 @@
   {
     "id": "papaya-raw",
     "name": "Papaya",
+    "name_as": "অমিতা",
+    "name_hi": "पपीता",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -228,6 +236,8 @@
   {
     "id": "mango-raw",
     "name": "Mango",
+    "name_as": "আম",
+    "name_hi": "आम",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -264,6 +274,8 @@
   {
     "id": "carrot-raw",
     "name": "Carrot",
+    "name_as": "গাজৰ",
+    "name_hi": "गाजर",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -300,6 +312,8 @@
   {
     "id": "cucumber-raw",
     "name": "Cucumber",
+    "name_as": "তিয়ঁহ",
+    "name_hi": "खीरा",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -337,6 +351,8 @@
   {
     "id": "spinach-raw",
     "name": "Spinach",
+    "name_as": "পালেং শাক",
+    "name_hi": "पालक",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -373,6 +389,8 @@
   {
     "id": "onion-raw",
     "name": "Onion",
+    "name_as": "পিয়াঁজ",
+    "name_hi": "प्याज",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -410,6 +428,8 @@
   {
     "id": "potato-raw",
     "name": "Potato",
+    "name_as": "আলু",
+    "name_hi": "आलू",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -446,6 +466,8 @@
   {
     "id": "rice-white-cooked",
     "name": "White Rice",
+    "name_as": "ভাত",
+    "name_hi": "चावल",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
@@ -483,6 +505,8 @@
   {
     "id": "dal-lentils-cooked",
     "name": "Cooked Lentils",
+    "name_as": "মচুৰ দাইল",
+    "name_hi": "मसूर दाल",
     "category": "Pulses",
     "food_type": "Cooked",
     "aliases": [
@@ -520,6 +544,8 @@
   {
     "id": "chickpeas-cooked",
     "name": "Chickpeas",
+    "name_as": "বুট",
+    "name_hi": "चना",
     "category": "Pulses",
     "food_type": "Cooked",
     "aliases": [
@@ -557,6 +583,8 @@
   {
     "id": "egg-boiled",
     "name": "Boiled Egg",
+    "name_as": "সিজোৱা কণী",
+    "name_hi": "उबला अंडा",
     "category": "Protein",
     "food_type": "Boiled",
     "aliases": [
@@ -593,6 +621,8 @@
   {
     "id": "milk-whole",
     "name": "Whole Milk",
+    "name_as": "গাখীৰ",
+    "name_hi": "दूध",
     "category": "Dairy",
     "food_type": "Liquid",
     "aliases": [
@@ -629,6 +659,8 @@
   {
     "id": "chicken-breast-cooked",
     "name": "Chicken Breast",
+    "name_as": "মুৰ্গীৰ মাংস",
+    "name_hi": "चिकन",
     "category": "Protein",
     "food_type": "Cooked",
     "aliases": [
@@ -666,6 +698,8 @@
   {
     "id": "almonds-raw",
     "name": "Almonds",
+    "name_as": "বাদাম",
+    "name_hi": "बादाम",
     "category": "Nuts & Seeds",
     "food_type": "Raw",
     "aliases": [
@@ -702,6 +736,8 @@
   {
     "id": "rohu-fish-cooked",
     "name": "Rohu Fish",
+    "name_as": "ৰৌ মাছ",
+    "name_hi": "रोहू मछली",
     "category": "Protein",
     "food_type": "Cooked",
     "aliases": [
@@ -738,6 +774,8 @@
   {
     "id": "pineapple-raw",
     "name": "Pineapple",
+    "name_as": "আনাৰস",
+    "name_hi": "अनानास",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -777,6 +815,8 @@
   {
     "id": "grapes-raw",
     "name": "Grapes",
+    "name_as": "আঙুৰ",
+    "name_hi": "अंगूर",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -816,6 +856,8 @@
   {
     "id": "strawberries-raw",
     "name": "Strawberries",
+    "name_as": "ষ্ট্ৰবেৰী",
+    "name_hi": "स्ट्रॉबेरी",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -855,6 +897,8 @@
   {
     "id": "blueberries-raw",
     "name": "Blueberries",
+    "name_as": "নীলবেৰী",
+    "name_hi": "ब्लूबेरी",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -893,6 +937,8 @@
   {
     "id": "watermelon-raw",
     "name": "Watermelon",
+    "name_as": "তৰমুজ",
+    "name_hi": "तरबूज",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -932,6 +978,8 @@
   {
     "id": "pear-raw",
     "name": "Pear",
+    "name_as": "নাচপতি",
+    "name_hi": "नाशपाती",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -971,6 +1019,8 @@
   {
     "id": "peach-raw",
     "name": "Peach",
+    "name_as": "পীচ",
+    "name_hi": "आड़ू",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1009,6 +1059,8 @@
   {
     "id": "kiwi-raw",
     "name": "Kiwi",
+    "name_as": "কিউই",
+    "name_hi": "कीवी",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1048,6 +1100,8 @@
   {
     "id": "avocado-raw",
     "name": "Avocado",
+    "name_as": "বাটাৰ ফল",
+    "name_hi": "एवोकाडो",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1087,6 +1141,8 @@
   {
     "id": "pomegranate-raw",
     "name": "Pomegranate",
+    "name_as": "ডালিম",
+    "name_hi": "अनार",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1126,6 +1182,8 @@
   {
     "id": "amla-raw",
     "name": "Indian Gooseberry (Amla)",
+    "name_as": "আমলখি",
+    "name_hi": "आंवला",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1166,6 +1224,8 @@
   {
     "id": "jackfruit-raw",
     "name": "Jackfruit",
+    "name_as": "কঁঠাল",
+    "name_hi": "कटहल",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1205,6 +1265,8 @@
   {
     "id": "lychee-raw",
     "name": "Lychee",
+    "name_as": "লিচু",
+    "name_hi": "लीची",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1244,6 +1306,8 @@
   {
     "id": "sapodilla-raw",
     "name": "Sapodilla (Chikoo)",
+    "name_as": "চিকু",
+    "name_hi": "चीकू",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1283,6 +1347,8 @@
   {
     "id": "custard-apple-raw",
     "name": "Custard Apple",
+    "name_as": "আতলচ",
+    "name_hi": "शरीफा",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1323,6 +1389,8 @@
   {
     "id": "dragon-fruit-raw",
     "name": "Dragon Fruit",
+    "name_as": "ড্ৰেগন ফল",
+    "name_hi": "ड्रैगन फ्रूट",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1362,6 +1430,8 @@
   {
     "id": "sweet-lime-raw",
     "name": "Sweet Lime (Mosambi)",
+    "name_as": "মচম্বি",
+    "name_hi": "मौसंबी",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1401,6 +1471,8 @@
   {
     "id": "lemon-raw",
     "name": "Lemon",
+    "name_as": "নেমু",
+    "name_hi": "नींबू",
     "category": "Fruits",
     "food_type": "Raw",
     "aliases": [
@@ -1440,6 +1512,8 @@
   {
     "id": "dates-dried",
     "name": "Dates (Dried)",
+    "name_as": "খেজুৰ",
+    "name_hi": "खजूर",
     "category": "Fruits",
     "food_type": "Dried",
     "aliases": [
@@ -1479,6 +1553,8 @@
   {
     "id": "raisins-dried",
     "name": "Raisins",
+    "name_as": "কিচমিচ",
+    "name_hi": "किशमिश",
     "category": "Fruits",
     "food_type": "Dried",
     "aliases": [
@@ -1518,6 +1594,8 @@
   {
     "id": "cauliflower-raw",
     "name": "Cauliflower",
+    "name_as": "ফুলকবি",
+    "name_hi": "गोभी",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1558,6 +1636,8 @@
   {
     "id": "cabbage-raw",
     "name": "Cabbage",
+    "name_as": "বন্ধাকবি",
+    "name_hi": "पत्ता गोभी",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1597,6 +1677,8 @@
   {
     "id": "beetroot-raw",
     "name": "Beetroot",
+    "name_as": "বীট",
+    "name_hi": "चुकंदर",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1636,6 +1718,8 @@
   {
     "id": "radish-raw",
     "name": "Radish",
+    "name_as": "মূলা",
+    "name_hi": "मूली",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1674,6 +1758,8 @@
   {
     "id": "pumpkin-raw",
     "name": "Pumpkin",
+    "name_as": "ৰঙালাও",
+    "name_hi": "कद्दू",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1713,6 +1799,8 @@
   {
     "id": "eggplant-raw",
     "name": "Eggplant (Brinjal)",
+    "name_as": "বেঙেনা",
+    "name_hi": "बैंगन",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1752,6 +1840,8 @@
   {
     "id": "okra-raw",
     "name": "Okra",
+    "name_as": "ভেণ্ডি",
+    "name_hi": "भिंडी",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1791,6 +1881,8 @@
   {
     "id": "green-peas-raw",
     "name": "Green Peas",
+    "name_as": "মটৰ",
+    "name_hi": "हरी मटर",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1830,6 +1922,8 @@
   {
     "id": "green-beans-raw",
     "name": "Green Beans",
+    "name_as": "ফ্ৰেঞ্চ বিন",
+    "name_hi": "हरी फलियां",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1869,6 +1963,8 @@
   {
     "id": "bitter-gourd-raw",
     "name": "Bitter Gourd",
+    "name_as": "তিতা কেৰেলা",
+    "name_hi": "करेला",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -1908,6 +2004,8 @@
   {
     "id": "oats-dry",
     "name": "Oats (Dry)",
+    "name_as": "ওটছ",
+    "name_hi": "ओट्स",
     "category": "Grains",
     "food_type": "Dry",
     "aliases": [
@@ -1946,6 +2044,8 @@
   {
     "id": "whole-wheat-flour",
     "name": "Whole Wheat Flour",
+    "name_as": "আটা",
+    "name_hi": "गेहूं का आटा",
     "category": "Grains",
     "food_type": "Dry",
     "aliases": [
@@ -1985,6 +2085,8 @@
   {
     "id": "brown-rice-cooked",
     "name": "Brown Rice (Cooked)",
+    "name_as": "ব্ৰাউন ৰাইচ",
+    "name_hi": "ब्राउन राइस",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
@@ -2024,6 +2126,8 @@
   {
     "id": "sweet-corn-boiled",
     "name": "Sweet Corn (Boiled)",
+    "name_as": "মিঠা ভুট্টা",
+    "name_hi": "मक्का",
     "category": "Grains",
     "food_type": "Boiled",
     "aliases": [
@@ -2063,6 +2167,8 @@
   {
     "id": "kidney-beans-cooked",
     "name": "Kidney Beans (Cooked)",
+    "name_as": "ৰাজমা",
+    "name_hi": "राजमा",
     "category": "Pulses",
     "food_type": "Cooked",
     "aliases": [
@@ -2102,6 +2208,8 @@
   {
     "id": "mung-beans-cooked",
     "name": "Mung Beans (Cooked)",
+    "name_as": "মগু দাইল",
+    "name_hi": "मूंग दाल",
     "category": "Pulses",
     "food_type": "Cooked",
     "aliases": [
@@ -2141,6 +2249,8 @@
   {
     "id": "black-gram-cooked",
     "name": "Black Gram (Cooked)",
+    "name_as": "মাটি মাহ",
+    "name_hi": "उड़द दाल",
     "category": "Pulses",
     "food_type": "Cooked",
     "aliases": [
@@ -2180,6 +2290,8 @@
   {
     "id": "soybeans-boiled",
     "name": "Soybeans (Boiled)",
+    "name_as": "সিজোৱা চয়াবিন",
+    "name_hi": "उबला सोयाबीन",
     "category": "Pulses",
     "food_type": "Boiled",
     "aliases": [
@@ -2218,6 +2330,8 @@
   {
     "id": "tofu-plain",
     "name": "Tofu (Plain)",
+    "name_as": "টোফু",
+    "name_hi": "सोया पनीर",
     "category": "Protein",
     "food_type": "Ready-to-eat",
     "aliases": [
@@ -2256,6 +2370,8 @@
   {
     "id": "paneer",
     "name": "Paneer",
+    "name_as": "পনীৰ",
+    "name_hi": "पनीर",
     "category": "Dairy",
     "food_type": "Fresh",
     "aliases": [
@@ -2295,6 +2411,8 @@
   {
     "id": "sweet-potato-raw",
     "name": "Sweet Potato",
+    "name_as": "মিঠা আলু",
+    "name_hi": "शकरकंद",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2334,6 +2452,8 @@
   {
     "id": "garlic-raw",
     "name": "Garlic",
+    "name_as": "নহৰু",
+    "name_hi": "लहसुन",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2372,6 +2492,8 @@
   {
     "id": "ginger-raw",
     "name": "Ginger",
+    "name_as": "আদা",
+    "name_hi": "अदरक",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2410,6 +2532,8 @@
   {
     "id": "green-chilli-raw",
     "name": "Green Chilli",
+    "name_as": "কেঁচা জলকীয়া",
+    "name_hi": "हरी मिर्च",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2449,6 +2573,8 @@
   {
     "id": "capsicum-green-raw",
     "name": "Green Capsicum",
+    "name_as": "সেউজীয়া কেপচিকাম",
+    "name_hi": "हरी शिमला मिर्च",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2488,6 +2614,8 @@
   {
     "id": "broccoli-raw",
     "name": "Broccoli",
+    "name_as": "ব্ৰকলি",
+    "name_hi": "ब्रोकोली",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2526,6 +2654,8 @@
   {
     "id": "lettuce-raw",
     "name": "Lettuce",
+    "name_as": "লেটুচ",
+    "name_hi": "लेट्यूस",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2564,6 +2694,8 @@
   {
     "id": "mushroom-white-raw",
     "name": "White Mushroom",
+    "name_as": "বগা কাঠফুল",
+    "name_hi": "सफेद मशरूम",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2603,6 +2735,8 @@
   {
     "id": "bottle-gourd-raw",
     "name": "Bottle Gourd",
+    "name_as": "লাউ",
+    "name_hi": "लौकी",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2642,6 +2776,8 @@
   {
     "id": "ridge-gourd-raw",
     "name": "Ridge Gourd",
+    "name_as": "জিকা",
+    "name_hi": "तुरई",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2681,6 +2817,8 @@
   {
     "id": "drumstick-pods-raw",
     "name": "Drumstick Pods",
+    "name_as": "মৰিঙা শুঁটি",
+    "name_hi": "सहजन की फली",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2720,6 +2858,8 @@
   {
     "id": "coriander-leaves-raw",
     "name": "Coriander Leaves",
+    "name_as": "ধনিয়া পাত",
+    "name_hi": "हरा धनिया",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2759,6 +2899,8 @@
   {
     "id": "mint-leaves-raw",
     "name": "Mint Leaves",
+    "name_as": "পদিনা পাত",
+    "name_hi": "पुदीना",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2798,6 +2940,8 @@
   {
     "id": "mustard-greens-raw",
     "name": "Mustard Greens",
+    "name_as": "সৰিয়হ শাক",
+    "name_hi": "सरसों का साग",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2837,6 +2981,8 @@
   {
     "id": "fenugreek-leaves-raw",
     "name": "Fenugreek Leaves",
+    "name_as": "মেথি শাক",
+    "name_hi": "मेथी",
     "category": "Vegetables",
     "food_type": "Raw",
     "aliases": [
@@ -2876,6 +3022,8 @@
   {
     "id": "coconut-meat-raw",
     "name": "Coconut Meat",
+    "name_as": "নাৰিকল",
+    "name_hi": "नारियल",
     "category": "Nuts & Seeds",
     "food_type": "Raw",
     "aliases": [
@@ -2914,6 +3062,8 @@
   {
     "id": "peanuts-raw",
     "name": "Peanuts",
+    "name_as": "বাদাম",
+    "name_hi": "मूंगफली",
     "category": "Nuts & Seeds",
     "food_type": "Raw",
     "aliases": [
@@ -2953,6 +3103,8 @@
   {
     "id": "cashews-raw",
     "name": "Cashews",
+    "name_as": "কাজু",
+    "name_hi": "काजू",
     "category": "Nuts & Seeds",
     "food_type": "Raw",
     "aliases": [
@@ -2992,6 +3144,8 @@
   {
     "id": "walnuts-raw",
     "name": "Walnuts",
+    "name_as": "আখৰোট",
+    "name_hi": "अखरोट",
     "category": "Nuts & Seeds",
     "food_type": "Raw",
     "aliases": [
@@ -3030,6 +3184,8 @@
   {
     "id": "sesame-seeds-dried",
     "name": "Sesame Seeds",
+    "name_as": "তিল",
+    "name_hi": "तिल",
     "category": "Nuts & Seeds",
     "food_type": "Dried",
     "aliases": [
@@ -3068,6 +3224,8 @@
   {
     "id": "sunflower-seeds-dried",
     "name": "Sunflower Seeds",
+    "name_as": "সূৰ্যমুখী গুটি",
+    "name_hi": "सूरजमुखी के बीज",
     "category": "Nuts & Seeds",
     "food_type": "Dried",
     "aliases": [
@@ -3106,6 +3264,8 @@
   {
     "id": "chia-seeds-dried",
     "name": "Chia Seeds",
+    "name_as": "চিয়া গুটি",
+    "name_hi": "चिया बीज",
     "category": "Nuts & Seeds",
     "food_type": "Dried",
     "aliases": [
@@ -3144,6 +3304,8 @@
   {
     "id": "flaxseeds-dried",
     "name": "Flaxseeds",
+    "name_as": "তিসি গুটি",
+    "name_hi": "अलसी",
     "category": "Nuts & Seeds",
     "food_type": "Dried",
     "aliases": [
@@ -3183,6 +3345,8 @@
   {
     "id": "curd-plain",
     "name": "Plain Curd (Yogurt)",
+    "name_as": "দৈ",
+    "name_hi": "दही",
     "category": "Dairy",
     "food_type": "Plain",
     "aliases": [
@@ -3222,6 +3386,8 @@
   {
     "id": "buttermilk-plain",
     "name": "Buttermilk (Plain)",
+    "name_as": "মাখন-গাখীৰ",
+    "name_hi": "छाछ",
     "category": "Dairy",
     "food_type": "Liquid",
     "aliases": [
@@ -3261,6 +3427,8 @@
   {
     "id": "yogurt-lowfat-plain",
     "name": "Low-fat Plain Yogurt",
+    "name_as": "কম চৰ্বিযুক্ত দৈ",
+    "name_hi": "लो-फैट दही",
     "category": "Dairy",
     "food_type": "Plain",
     "aliases": [
@@ -3299,6 +3467,8 @@
   {
     "id": "idli-plain",
     "name": "Idli (Plain)",
+    "name_as": "ইডলি",
+    "name_hi": "इडली",
     "category": "Grains",
     "food_type": "Steamed",
     "aliases": [
@@ -3337,6 +3507,8 @@
   {
     "id": "dosa-plain",
     "name": "Dosa (Plain)",
+    "name_as": "দোচা",
+    "name_hi": "डोसा",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
@@ -3376,6 +3548,8 @@
   {
     "id": "chapati-whole-wheat",
     "name": "Chapati (Whole Wheat)",
+    "name_as": "ৰুটি",
+    "name_hi": "रोटी",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
@@ -3415,6 +3589,8 @@
   {
     "id": "poha-cooked",
     "name": "Poha (Cooked)",
+    "name_as": "চিৰা",
+    "name_hi": "पोहा",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
@@ -3454,6 +3630,8 @@
   {
     "id": "upma-cooked",
     "name": "Upma (Cooked)",
+    "name_as": "উপমা",
+    "name_hi": "उपमा",
     "category": "Grains",
     "food_type": "Cooked",
     "aliases": [
