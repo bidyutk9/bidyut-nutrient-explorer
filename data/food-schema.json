@@ -1,0 +1,40 @@
+
+{
+  "databaseVersion": "1.0",
+  "defaultServingBasis": "per 100 g edible portion",
+  "requiredFields": [
+    "id",
+    "name",
+    "aliases",
+    "category",
+    "preparation",
+    "nutrients",
+    "dataStatus",
+    "source"
+  ],
+  "dataStatusOptions": [
+    "verified",
+    "estimated",
+    "unverified"
+  ],
+  "sourceFormat": {
+    "name": "Source publication or database",
+    "url": "Official source URL",
+    "referenceId": "Food reference or database ID",
+    "accessDate": "YYYY-MM-DD"
+  },
+  "preparationOptions": [
+    "raw",
+    "boiled",
+    "cooked",
+    "roasted",
+    "fried",
+    "dried",
+    "other"
+  ],
+  "nutrientRules": {
+    "unit": "g, mg, µg or kcal as appropriate",
+    "unknownValue": null,
+    "zeroValue": "Use only when supported by the source"
+  }
+}
