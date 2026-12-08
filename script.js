@@ -30,10 +30,10 @@ function requestAssameseTransliteration(query) {
   assameseTransliterationCandidates = [];
 
   if (
-    currentLanguage !== "as" ||
-    !/[A-Za-z]/.test(query) ||
-    query.trim().length < 2
-  ) {
+  !["as", "hi"].includes(currentLanguage) ||
+  !/[A-Za-z]/.test(query) ||
+  query.trim().length < 2
+) {
     renderSuggestions();
     return;
   }
