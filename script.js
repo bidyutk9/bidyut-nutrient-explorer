@@ -777,24 +777,50 @@ function renderSuggestions() {
     return;
   }
 
+  // 1. Show Google Assamese transliteration candidates
+  if (currentLanguage === "as") {
+    assameseTransliterationCandidates.forEach(candidate => {
+      const button = document.createElement("button");
+
+      button.type = "button";
+      button.className = "suggestion-item";
+      button.textContent = candidate;
+
+      button.addEventListener("click", () => {
+        foodSearch.value = candidate;
+        assameseTransliterationCandidates = [];
+        suggestions.style.display = "none";
+        renderFoodResults();
+      });
+
+      suggestions.appendChild(button);
+    });
+  }
+
+  // 2. Show matching foods from the database
   const results = foods
     .filter(food => matchesFood(food, query))
     .slice(0, 6);
 
-  if (!results.length) {
-    suggestions.style.display = "none";
-    return;
-  }
-
   results.forEach(food => {
+    const displayName = getFoodDisplayName(food);
+
+    // Avoid duplicate suggestions
+    const alreadyShown = Array.from(
+      suggestions.children
+    ).some(button => button.textContent === displayName);
+
+    if (alreadyShown) return;
+
     const button = document.createElement("button");
 
     button.type = "button";
     button.className = "suggestion-item";
-    button.textContent = getFoodDisplayName(food);
+    button.textContent = displayName;
 
     button.addEventListener("click", () => {
-      foodSearch.value = getFoodDisplayName(food);
+      foodSearch.value = displayName;
+      assameseTransliterationCandidates = [];
       suggestions.style.display = "none";
       renderFoodResults();
     });
@@ -802,7 +828,8 @@ function renderSuggestions() {
     suggestions.appendChild(button);
   });
 
-  suggestions.style.display = "block";
+  suggestions.style.display =
+    suggestions.children.length > 0 ? "block" : "none";
 }
 
 // -----------------------------------------------------
