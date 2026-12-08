@@ -392,6 +392,17 @@ function t(key) {
     translations.en[key] ??
     key;
 }
+function getFoodDisplayName(food) {
+    if (currentLanguage === "as" && food.name_as) {
+        return food.name_as;
+    }
+
+    if (currentLanguage === "hi" && food.name_hi) {
+        return food.name_hi;
+    }
+
+    return food.name;
+}
 
 // -----------------------------------------------------
 // NUTRIENT DEFINITIONS
