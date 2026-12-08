@@ -62,11 +62,11 @@ function requestAssameseTransliteration(query) {
       const data = await response.json();
 
       if (
-        requestId !== transliterationRequestId ||
-        currentLanguage !== "as"
-      ) {
-        return;
-      }
+  requestId !== transliterationRequestId ||
+  !["as", "hi"].includes(currentLanguage)
+) {
+  return;
+}
 
       if (data && data[0] === "SUCCESS") {
         const entry = data[1].find(item =>
