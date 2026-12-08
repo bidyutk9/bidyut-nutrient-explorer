@@ -1252,6 +1252,7 @@ document.querySelectorAll(".category-btn").forEach(button => {
 // -----------------------------------------------------
 
 foodSearch.addEventListener("input", () => {
+   convertAssameseFoodSearch();
   activeCategory = "All";
 
   document.querySelectorAll(".category-btn")
