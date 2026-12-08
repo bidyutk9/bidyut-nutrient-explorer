@@ -16,15 +16,6 @@ const $ = (id) => document.getElementById(id);
 
 const foodSearch = $("foodSearch");
 // Pramukh IME - Assamese phonetic typing
-function activateAssameseTyping() {
-    if (typeof pramukhIME === "undefined") {
-        console.warn("Pramukh IME library not loaded.");
-        return;
-    }
-
-    pramukhIME.setLanguage("pramukhindic", "assamese");
-    pramukhIME.enable();
-}
 // Assamese phonetic typing support
 let assameseIME = null;
 
@@ -471,15 +462,7 @@ function applyLanguage(language) {
 
   currentLanguage = language;
   document.documentElement.lang = language;
-   // Assamese phonetic typing control
-if (typeof pramukhIME !== "undefined") {
-    if (language === "as") {
-        pramukhIME.setLanguage("pramukhindic", "assamese");
-        pramukhIME.enable();
-    } else {
-        pramukhIME.disable();
-    }
-}
+   
   languageSelect.value = language;
 
   const setText = (selector, value) => {
