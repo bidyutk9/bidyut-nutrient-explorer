@@ -358,8 +358,9 @@
       "vitamin_b1": null, "vitamin_b2": null,
       "vitamin_b3": null, "vitamin_b6": null,
       "vitamin_b9": null, "vitamin_b12": null
-    },
-    
+    }
+  },
+
   {
     "id": "pineapple-raw",
     "name": "Pineapple",
