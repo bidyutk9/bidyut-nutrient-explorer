@@ -1,1 +1,233 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BIDYUT NUTRIENT EXPLORER</title>
+
+  <meta name="description" content="Explore approximate nutrition values of 1000 Indian, Assamese and international foods. Calculate calories, protein, vitamins and minerals for your meals.">
+
+  <meta name="theme-color" content="#10251e">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">B</div>
+      <div>
+        <h1>BIDYUT NUTRIENT EXPLORER</h1>
+        <p>Know your food. Understand your nutrition.</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="as">অসমীয়া</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+
+      <button id="themeToggle" class="icon-button" aria-label="Toggle theme">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <span class="eyebrow">FREE FOOD NUTRITION CALCULATOR</span>
+      <h2>Discover What's Inside Your Food</h2>
+      <p>
+        Search food items, enter quantities and explore their
+        approximate nutritional values.
+      </p>
+    </section>
+
+    <section class="search-panel panel">
+
+      <div class="section-heading">
+        <div>
+          <h2>Add Your Food</h2>
+          <p>Enter one or multiple food items.</p>
+        </div>
+        <span class="food-count" id="databaseCount">
+          Loading foods...
+        </span>
+      </div>
+
+      <label for="foodSearch">Search food items</label>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="foodSearch"
+          placeholder="Try Apple, Orange, Tomato, Rice..."
+          autocomplete="off"
+        >
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="suggestions" class="suggestions"></div>
+
+      <div class="quick-categories">
+        <button class="category-btn active" data-category="All">All</button>
+        <button class="category-btn" data-category="Fruits">Fruits</button>
+        <button class="category-btn" data-category="Vegetables">Vegetables</button>
+        <button class="category-btn" data-category="Grains">Grains</button>
+        <button class="category-btn" data-category="Pulses">Pulses</button>
+        <button class="category-btn" data-category="Dairy">Dairy</button>
+        <button class="category-btn" data-category="Protein">Protein</button>
+        <button class="category-btn" data-category="Nuts & Seeds">Nuts & Seeds</button>
+      </div>
+
+      <div id="foodResults" class="food-results">
+        <p class="empty-message">Search or select a food category.</p>
+      </div>
+
+    </section>
+
+    <section class="panel selected-panel">
+
+      <div class="section-heading">
+        <div>
+          <h2>Your Selected Foods</h2>
+          <p>Adjust the quantity of each food.</p>
+        </div>
+
+        <button id="clearAllBtn" class="text-button">
+          Clear all
+        </button>
+      </div>
+
+      <div id="selectedFoods">
+        <p class="empty-message">
+          No foods selected yet. Search and add some foods.
+        </p>
+      </div>
+
+      <div class="calculate-area">
+        <button id="calculateBtn" class="primary-button">
+          Calculate Nutrition
+        </button>
+      </div>
+
+    </section>
+
+    <section id="nutritionSection" class="nutrition-section hidden">
+
+      <div class="section-heading">
+        <div>
+          <h2>Nutrition Report</h2>
+          <p>Approximate nutritional values of your selected foods.</p>
+        </div>
+
+        <button id="downloadBtn" class="secondary-button">
+          Download Report
+        </button>
+      </div>
+
+      <div class="summary-grid">
+
+        <div class="summary-card">
+          <span>Calories</span>
+          <strong id="totalCalories">0</strong>
+          <small>kcal</small>
+        </div>
+
+        <div class="summary-card">
+          <span>Protein</span>
+          <strong id="totalProtein">0</strong>
+          <small>g</small>
+        </div>
+
+        <div class="summary-card">
+          <span>Carbohydrates</span>
+          <strong id="totalCarbs">0</strong>
+          <small>g</small>
+        </div>
+
+        <div class="summary-card">
+          <span>Total Fat</span>
+          <strong id="totalFat">0</strong>
+          <small>g</small>
+        </div>
+
+        <div class="summary-card">
+          <span>Dietary Fibre</span>
+          <strong id="totalFibre">0</strong>
+          <small>g</small>
+        </div>
+
+        <div class="summary-card">
+          <span>Sugars</span>
+          <strong id="totalSugar">0</strong>
+          <small>g</small>
+        </div>
+
+      </div>
+
+      <div class="panel nutrient-panel">
+        <h3>Detailed Nutrient Information</h3>
+
+        <div class="table-wrapper">
+          <table id="nutrientTable">
+            <thead>
+              <tr>
+                <th>Nutrient</th>
+                <th>Amount</th>
+                <th>Unit</th>
+              </tr>
+            </thead>
+            <tbody id="nutrientTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel food-breakdown">
+        <h3>Food-wise Nutrition</h3>
+        <div id="foodBreakdown"></div>
+      </div>
+
+      <p class="disclaimer">
+        Nutrition values are estimates, not laboratory measurements.
+        Actual values may vary depending on food variety, brand,
+        preparation and cooking method. This tool is for general
+        educational purposes and is not a substitute for professional
+        dietary or medical advice.
+      </p>
+
+    </section>
+
+    <section class="about-section panel">
+      <h2>About This Tool</h2>
+      <p>
+        BIDYUT NUTRIENT EXPLORER helps you understand the approximate
+        nutritional composition of everyday Indian, Assamese and
+        international foods.
+      </p>
+      <p>
+        Search foods, calculate meal nutrition and explore essential
+        nutrients in one place.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>BIDYUTSCREATIONS</strong>
+    <p>Know your food. Make informed choices.</p>
+    <p>Created by Bidyut Kalita</p>
+    <small>© <span id="currentYear"></span> BIDYUTSCREATIONS. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
