@@ -471,6 +471,15 @@ function applyLanguage(language) {
 
   currentLanguage = language;
   document.documentElement.lang = language;
+   // Assamese phonetic typing control
+if (typeof pramukhIME !== "undefined") {
+    if (language === "as") {
+        pramukhIME.setLanguage("pramukhindic", "assamese");
+        pramukhIME.enable();
+    } else {
+        pramukhIME.disable();
+    }
+}
   languageSelect.value = language;
 
   const setText = (selector, value) => {
