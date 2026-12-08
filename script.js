@@ -778,7 +778,7 @@ function renderSuggestions() {
   }
 
   // 1. Show Google Assamese transliteration candidates
-  if (currentLanguage === "as") {
+  if (["as", "hi"].includes(currentLanguage)) {
     assameseTransliterationCandidates.forEach(candidate => {
       const button = document.createElement("button");
 
