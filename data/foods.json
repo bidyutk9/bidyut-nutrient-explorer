@@ -358,6 +358,208 @@
       "vitamin_b1": null, "vitamin_b2": null,
       "vitamin_b3": null, "vitamin_b6": null,
       "vitamin_b9": null, "vitamin_b12": null
+    },
+    
+  {
+    "id": "pineapple-raw",
+    "name": "Pineapple",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Anaras", "আনাৰস", "अनानास"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 50, "protein": 0.54, "carbs": 13.12,
+      "fat": 0.12, "fibre": 1.4, "sugar": 9.85,
+      "calcium": 13, "iron": 0.29, "potassium": 109,
+      "sodium": 1, "magnesium": 12, "zinc": 0.12,
+      "phosphorus": 8, "vitamin_a": 3, "vitamin_c": 47.8,
+      "vitamin_d": null, "vitamin_e": 0.02, "vitamin_k": 0.7,
+      "vitamin_b1": 0.079, "vitamin_b2": 0.032,
+      "vitamin_b3": 0.5, "vitamin_b6": 0.112,
+      "vitamin_b9": 18, "vitamin_b12": null
     }
+  },
+  {
+    "id": "grapes-raw",
+    "name": "Grapes",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Angur", "আঙুৰ", "अंगूर"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 69, "protein": 0.72, "carbs": 18.1,
+      "fat": 0.16, "fibre": 0.9, "sugar": 15.48,
+      "calcium": 10, "iron": 0.36, "potassium": 191,
+      "sodium": 2, "magnesium": 7, "zinc": 0.07,
+      "phosphorus": 20, "vitamin_a": 3, "vitamin_c": 3.2,
+      "vitamin_d": null, "vitamin_e": 0.19, "vitamin_k": 14.6,
+      "vitamin_b1": 0.069, "vitamin_b2": 0.07,
+      "vitamin_b3": 0.188, "vitamin_b6": 0.086,
+      "vitamin_b9": 2, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "strawberries-raw",
+    "name": "Strawberries",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Strawberry", "ষ্ট্ৰবেৰী", "स्ट्रॉबेरी"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 32, "protein": 0.67, "carbs": 7.68,
+      "fat": 0.3, "fibre": 2, "sugar": 4.89,
+      "calcium": 16, "iron": 0.41, "potassium": 153,
+      "sodium": 1, "magnesium": 13, "zinc": 0.14,
+      "phosphorus": 24, "vitamin_a": 1, "vitamin_c": 58.8,
+      "vitamin_d": null, "vitamin_e": 0.29, "vitamin_k": 2.2,
+      "vitamin_b1": 0.024, "vitamin_b2": 0.022,
+      "vitamin_b3": 0.386, "vitamin_b6": 0.047,
+      "vitamin_b9": 24, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "blueberries-raw",
+    "name": "Blueberries",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["নীলবেৰী", "ब्लूबेरी"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 57, "protein": 0.74, "carbs": 14.49,
+      "fat": 0.33, "fibre": 2.4, "sugar": 9.96,
+      "calcium": 6, "iron": 0.28, "potassium": 77,
+      "sodium": 1, "magnesium": 6, "zinc": 0.16,
+      "phosphorus": 12, "vitamin_a": 3, "vitamin_c": 9.7,
+      "vitamin_d": null, "vitamin_e": 0.57, "vitamin_k": 19.3,
+      "vitamin_b1": 0.037, "vitamin_b2": 0.041,
+      "vitamin_b3": 0.418, "vitamin_b6": 0.052,
+      "vitamin_b9": 6, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "watermelon-raw",
+    "name": "Watermelon",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Tarbuj", "তৰমুজ", "तरबूज"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 30, "protein": 0.61, "carbs": 7.55,
+      "fat": 0.15, "fibre": 0.4, "sugar": 6.2,
+      "calcium": 7, "iron": 0.24, "potassium": 112,
+      "sodium": 1, "magnesium": 10, "zinc": 0.1,
+      "phosphorus": 11, "vitamin_a": 28, "vitamin_c": 8.1,
+      "vitamin_d": null, "vitamin_e": 0.05, "vitamin_k": 0.1,
+      "vitamin_b1": 0.033, "vitamin_b2": 0.021,
+      "vitamin_b3": 0.178, "vitamin_b6": 0.045,
+      "vitamin_b9": 3, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "pear-raw",
+    "name": "Pear",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["নাচপতি", "নাশপাতি", "नाशपाती"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 57, "protein": 0.36, "carbs": 15.23,
+      "fat": 0.14, "fibre": 3.1, "sugar": 9.75,
+      "calcium": 9, "iron": 0.18, "potassium": 116,
+      "sodium": 1, "magnesium": 7, "zinc": 0.1,
+      "phosphorus": 12, "vitamin_a": 1, "vitamin_c": 4.3,
+      "vitamin_d": null, "vitamin_e": 0.12, "vitamin_k": 4.4,
+      "vitamin_b1": 0.012, "vitamin_b2": 0.026,
+      "vitamin_b3": 0.161, "vitamin_b6": 0.029,
+      "vitamin_b9": 7, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "peach-raw",
+    "name": "Peach",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["পীচ", "आड़ू"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 39, "protein": 0.91, "carbs": 9.54,
+      "fat": 0.25, "fibre": 1.5, "sugar": 8.39,
+      "calcium": 6, "iron": 0.25, "potassium": 190,
+      "sodium": 0, "magnesium": 9, "zinc": 0.17,
+      "phosphorus": 20, "vitamin_a": 16, "vitamin_c": 6.6,
+      "vitamin_d": null, "vitamin_e": 0.73, "vitamin_k": 2.6,
+      "vitamin_b1": 0.024, "vitamin_b2": 0.031,
+      "vitamin_b3": 0.806, "vitamin_b6": 0.025,
+      "vitamin_b9": 4, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "kiwi-raw",
+    "name": "Kiwi",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Kiwifruit", "কিউই", "कीवी"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 61, "protein": 1.14, "carbs": 14.66,
+      "fat": 0.52, "fibre": 3, "sugar": 8.99,
+      "calcium": 34, "iron": 0.31, "potassium": 312,
+      "sodium": 3, "magnesium": 17, "zinc": 0.14,
+      "phosphorus": 34, "vitamin_a": 4, "vitamin_c": 92.7,
+      "vitamin_d": null, "vitamin_e": 1.46, "vitamin_k": 40.3,
+      "vitamin_b1": 0.027, "vitamin_b2": 0.025,
+      "vitamin_b3": 0.341, "vitamin_b6": 0.063,
+      "vitamin_b9": 25, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "avocado-raw",
+    "name": "Avocado",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Butter fruit", "বাটাৰ ফল", "एवोकाडो"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 160, "protein": 2, "carbs": 8.53,
+      "fat": 14.66, "fibre": 6.7, "sugar": 0.66,
+      "calcium": 12, "iron": 0.55, "potassium": 485,
+      "sodium": 7, "magnesium": 29, "zinc": 0.64,
+      "phosphorus": 52, "vitamin_a": 7, "vitamin_c": 10,
+      "vitamin_d": null, "vitamin_e": 2.07, "vitamin_k": 21,
+      "vitamin_b1": 0.067, "vitamin_b2": 0.13,
+      "vitamin_b3": 1.738, "vitamin_b6": 0.257,
+      "vitamin_b9": 81, "vitamin_b12": null
+    }
+  },
+  {
+    "id": "pomegranate-raw",
+    "name": "Pomegranate",
+    "category": "Fruits",
+    "food_type": "Raw",
+    "aliases": ["Dalim", "ডালিম", "अनार"],
+    "dataStatus": "estimated",
+    "source": "USDA FoodData Central - reference; record-level verification pending",
+    "nutrients": {
+      "calories": 83, "protein": 1.67, "carbs": 18.7,
+      "fat": 1.17, "fibre": 4, "sugar": 13.67,
+      "calcium": 10, "iron": 0.3, "potassium": 236,
+      "sodium": 3, "magnesium": 12, "zinc": 0.35,
+      "phosphorus": 36, "vitamin_a": 0, "vitamin_c": 10.2,
+      "vitamin_d": null, "vitamin_e": 0.6, "vitamin_k": 16.4,
+      "vitamin_b1": 0.067, "vitamin_b2": 0.053,
+      "vitamin_b3": 0.293, "vitamin_b6": 0.075,
+      "vitamin_b9": 38, "vitamin_b12": null
+    }
+  }
+
   }
 ]
