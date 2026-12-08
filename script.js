@@ -15,100 +15,78 @@
 const $ = (id) => document.getElementById(id);
 
 const foodSearch = $("foodSearch");
-
 // -----------------------------------------------------
-// ASSAMESE PHONETIC FOOD SEARCH
+// GOOGLE ASSAMESE PHONETIC TYPING
 // -----------------------------------------------------
 
-const assameseFoodWords = {
-  apel: "আপেল",
-  apple: "আপেল",
-  komola: "কমলা",
-  aam: "আম",
-  am: "আম",
-  kola: "কলা",
-  kela: "কলা",
-  alu: "আলু",
-  potato: "আলু",
-  bilahi: "বিলাহী",
-  tomato: "বিলাহী",
-  piyaj: "পিয়াঁজ",
-  pyaj: "পিয়াঁজ",
-  onion: "পিয়াঁজ",
-  nahoru: "নহৰু",
-  nahar: "নহৰু",
-  garlic: "নহৰু",
-  ada: "আদা",
-  ginger: "আদা",
-  bhat: "ভাত",
-  rice: "চাউল",
-  dal: "দাইল",
-  daal: "দাইল",
-  masur: "মচুৰ",
-  egg: "কণী",
-  dim: "কণী",
-  fish: "মাছ",
-  maas: "মাছ",
-  chicken: "মুৰ্গী",
-  kukura: "মুৰ্গী",
-  gakhir: "গাখীৰ",
-  gakhir: "গাখীৰ",
-  milk: "গাখীৰ",
-  doi: "দৈ",
-  curd: "দৈ",
-  pani: "পানী",
-  water: "পানী",
-  nimok: "নিমখ",
-  nimak: "নিমখ",
-  salt: "নিমখ",
-  chini: "চেনি",
-  sugar: "চেনি",
-  tel: "তেল",
-  oil: "তেল",
-  ruti: "ৰুটি",
-  roti: "ৰুটি",
-  bread: "পাউৰুটি",
-  komora: "ৰঙালাউ",
-  lau: "লাউ",
-  jhinga: "জিকা",
-  bhendi: "ভেণ্ডি",
-  carrot: "গাজৰ",
-  gajor: "গাজৰ",
-  cucumber: "তিয়ঁহ",
-  tiyoh: "তিয়ঁহ",
-  lemon: "নেমু",
-  nemu: "নেমু",
-  kola: "কলা",
-  banana: "কল",
-  mango: "আম",
-  orange: "কমলা"
-};
+let assameseTransliterationCandidates = [];
+let transliterationTimer = null;
+let transliterationRequestId = 0;
 
-function convertAssameseFoodSearch() {
-  if (currentLanguage !== "as") return;
+function requestAssameseTransliteration(query) {
+  clearTimeout(transliterationTimer);
 
-  foodSearch.value = foodSearch.value.replace(/\S+/g, word => {
-    return assameseFoodWords[word.toLowerCase()] || word;
-  });
-}
+  const requestId = ++transliterationRequestId;
+  assameseTransliterationCandidates = [];
 
-// Pramukh IME - Assamese phonetic typing
-// Assamese phonetic typing support
-let assameseIME = null;
+  if (
+    currentLanguage !== "as" ||
+    !/[A-Za-z]/.test(query) ||
+    query.trim().length < 2
+  ) {
+    renderSuggestions();
+    return;
+  }
 
-function setupAssameseTyping() {
-    if (typeof jQuery === "undefined" || !jQuery.fn.ime) {
-        console.warn("Assamese typing library is not loaded.");
+  transliterationTimer = setTimeout(async () => {
+    try {
+      const params = new URLSearchParams({
+        text: query.trim(),
+        itc: "as-t-i0-und",
+        num: "5",
+        cp: "0",
+        cs: "1",
+        ie: "utf-8",
+        oe: "utf-8",
+        app: "demopage"
+      });
+
+      const response = await fetch(
+        `https://inputtools.google.com/request?${params.toString()}`
+      );
+
+      if (!response.ok) {
+        throw new Error("Assamese typing service unavailable.");
+      }
+
+      const data = await response.json();
+
+      if (
+        requestId !== transliterationRequestId ||
+        currentLanguage !== "as"
+      ) {
         return;
-    }
+      }
 
-    if (!assameseIME) {
-        jQuery(foodSearch).ime({
-            languages: ["as"]
-        });
+      if (data && data[0] === "SUCCESS") {
+        const entry = data[1].find(item =>
+          Array.isArray(item) && Array.isArray(item[1])
+        );
 
-        assameseIME = jQuery(foodSearch).data("ime");
+        if (entry) {
+          assameseTransliterationCandidates =
+            entry[1].filter(value =>
+              typeof value === "string"
+            ).slice(0, 5);
+        }
+      }
+
+      renderSuggestions();
+
+    } catch (error) {
+      console.warn("Assamese typing error:", error);
     }
+  }, 300);
 }
 const searchBtn = $("searchBtn");
 const suggestions = $("suggestions");
