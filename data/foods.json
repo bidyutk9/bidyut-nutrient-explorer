@@ -1,6 +1,8 @@
 [
   {
     "id": "apple-raw",
+    "name_as": "আপেল",
+    "name_hi": "सेब",
     "name": "Apple",
     "category": "Fruits",
     "food_type": "Raw",
