@@ -583,11 +583,13 @@ function matchesFood(food, query) {
   if (!search) return false;
 
   const searchableText = [
-    food.name,
-    food.category,
-    food.food_type,
-    ...(food.aliases || [])
-  ].map(normalizeText);
+  food.name,
+  food.name_as,
+  food.name_hi,
+  food.category,
+  food.food_type,
+  ...(food.aliases || [])
+].map(normalizeText);
 
   return searchableText.some(value =>
     value.includes(search)
@@ -598,11 +600,13 @@ function findFoodByName(query) {
   const search = normalizeText(query);
 
   return foods.find(food =>
-    normalizeText(food.name) === search ||
-    (food.aliases || []).some(alias =>
-      normalizeText(alias) === search
-    )
-  );
+  normalizeText(food.name) === search ||
+  normalizeText(food.name_as) === search ||
+  normalizeText(food.name_hi) === search ||
+  (food.aliases || []).some(alias =>
+    normalizeText(alias) === search
+  )
+);
 }
 
 // -----------------------------------------------------
@@ -649,7 +653,7 @@ function renderFoodResults() {
     card.className = "food-card";
 
     const name = document.createElement("h3");
-    name.textContent = food.name;
+    name.textContent = getFoodDisplayName(food);
 
     const category = document.createElement("p");
     category.textContent =
@@ -713,10 +717,10 @@ function renderSuggestions() {
 
     button.type = "button";
     button.className = "suggestion-item";
-    button.textContent = food.name;
+    button.textContent = getFoodDisplayName(food);
 
     button.addEventListener("click", () => {
-      foodSearch.value = food.name;
+      foodSearch.value = getFoodDisplayName(food);
       suggestions.style.display = "none";
       renderFoodResults();
     });
@@ -784,7 +788,7 @@ function renderSelectedFoods() {
     const details = document.createElement("div");
 
     const name = document.createElement("h4");
-    name.textContent = food.name;
+    name.textContent = getFoodDisplayName(food);
 
     const type = document.createElement("small");
     type.textContent =
@@ -802,7 +806,7 @@ function renderSelectedFoods() {
     quantity.value = item.quantity;
     quantity.setAttribute(
       "aria-label",
-      `${t("quantityLabel")} ${food.name}`
+      `${t("quantityLabel")} ${getFoodDisplayName(food)}`
     );
 
     quantity.addEventListener("change", () => {
@@ -1028,7 +1032,7 @@ function renderFoodBreakdown(report) {
     const heading = document.createElement("h4");
 
     heading.textContent =
-      `${item.food.name} — ${formatNumber(item.quantity)} ${t("grams")}`;
+      `${getFoodDisplayName(item.food)} — ${formatNumber(item.quantity)} ${t("grams")}`;
 
     const details = document.createElement("p");
     const n = item.nutrition;
@@ -1067,7 +1071,7 @@ function downloadReport() {
 
   report.items.forEach(item => {
     lines.push(
-      `${item.food.name}: ${item.quantity} ${t("grams")}`
+      `${getFoodDisplayName(item.food)}: ${item.quantity} ${t("grams")}`
     );
   });
 
