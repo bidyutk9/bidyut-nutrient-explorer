@@ -42,7 +42,7 @@ function requestAssameseTransliteration(query) {
     try {
       const params = new URLSearchParams({
         text: query.trim(),
-        itc: "as-t-i0-und",
+        itc: currentLanguage === "as" ? "as-t-i0-und" : "hi-t-i0-und",
         num: "5",
         cp: "0",
         cs: "1",
