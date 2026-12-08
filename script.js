@@ -1257,15 +1257,20 @@ document.querySelectorAll(".category-btn").forEach(button => {
 // -----------------------------------------------------
 
 foodSearch.addEventListener("input", () => {
-   convertAssameseFoodSearch();
   activeCategory = "All";
 
   document.querySelectorAll(".category-btn")
     .forEach(item => item.classList.remove("active"));
 
-  document.querySelector(
+  const allCategoryButton = document.querySelector(
     '.category-btn[data-category="All"]'
-  ).classList.add("active");
+  );
+
+  if (allCategoryButton) {
+    allCategoryButton.classList.add("active");
+  }
+
+  requestAssameseTransliteration(foodSearch.value);
 
   renderSuggestions();
   renderFoodResults();
