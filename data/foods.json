@@ -41,7 +41,9 @@
   {
     "id": "orange-raw",
     "name": "Orange",
-    "category": "Fruits",
+"name_as": "কমলা",
+"name_hi": "संतरा",
+"category": "Fruits",
     "food_type": "Raw",
     "aliases": [
       "কমলা",
