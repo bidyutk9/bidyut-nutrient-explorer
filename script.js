@@ -15,6 +15,23 @@
 const $ = (id) => document.getElementById(id);
 
 const foodSearch = $("foodSearch");
+// Assamese phonetic typing support
+let assameseIME = null;
+
+function setupAssameseTyping() {
+    if (typeof jQuery === "undefined" || !jQuery.fn.ime) {
+        console.warn("Assamese typing library is not loaded.");
+        return;
+    }
+
+    if (!assameseIME) {
+        jQuery(foodSearch).ime({
+            languages: ["as"]
+        });
+
+        assameseIME = jQuery(foodSearch).data("ime");
+    }
+}
 const searchBtn = $("searchBtn");
 const suggestions = $("suggestions");
 const foodResults = $("foodResults");
